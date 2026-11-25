@@ -1,16 +1,16 @@
 // Dates
 
 let date = new Date()
-// console.log(date.toString())
-// console.log(date.toDateString())
-// console.log(date.toLocaleString())
-// console.log(typeof date)
+console.log(date.toString())
+console.log(date.toDateString())
+console.log(date.toLocaleString())
+console.log(typeof date)
 
 let mydate = new Date(2023,0,23)
-// console.log(mydate.toString())
+console.log(mydate.toString())
 
 let mydate1 = new Date(2023,0,23,5,6)
-// console.log(mydate1.toLocaleString())
+console.log(mydate1.toLocaleString())
 
 let mydate2 = new Date("2024-03-15")
 console.log(mydate2.toLocaleString())

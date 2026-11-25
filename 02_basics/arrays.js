@@ -39,5 +39,3 @@ const myn1 = array.slice(1,4) // slice funcrtion is does affect the original arr
 const myn2 = array.splice(1,2) // splice function can be chanage the original value of array
 console.log(myn2)
 console.log("B" , array)
-
-

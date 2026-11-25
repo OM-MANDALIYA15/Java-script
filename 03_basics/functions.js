@@ -4,12 +4,12 @@ function myfun()
 }
 // myfun()
 
-// function add(number1 , number2)
-// {
-//     console.log(number1 + number2)
-// }
-// let num = add(1,2)
-// console.log(num)
+function add(number1 , number2)
+{
+    console.log(number1 + number2)
+}
+let num = add(1,2)
+console.log(num)
 
 function add(n1,n2)
 {

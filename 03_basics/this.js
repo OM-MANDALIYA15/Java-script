@@ -13,18 +13,18 @@ const user = {
 // user.welcomemsg()
 // console.log(this) // Empty object
 
-// function one()
-// {
-//     console.log(this)
-// }
-// one()
+function one()
+{
+    console.log(this)
+}
+one()
 
-// const two = function()
-// {
-//     let uname = "hello"
-//     console.log(this.uname)
-// }
-// two()
+const two = function()
+{
+    let uname = "hello"
+    console.log(this.uname)
+}
+two()
 
 
 // const two = () => {

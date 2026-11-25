@@ -5,11 +5,6 @@ console.log(typeof(a))
 let value = Number(a);
 console.log(typeof value);
 console.log(value)
-
-//"20" => 20
-// "20abc" => Nan(Not a Number)
-// true => 1 ; false => 0
-
 let num = "om"
 let boolean = Boolean(num)
 console.log(boolean)
