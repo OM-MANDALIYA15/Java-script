@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html events</title>
+</head>
+
+<body style="background-color: #414141; color: aliceblue;">
+    <h2>Amazing images</h2>
+    <div>
+        <ul id="images">
+            <li><img width="200px" id="photoshop"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3DIIOn8T932uYgd4HgNAcnjoR5I123CKofOB_pyNRwA&s=10"
+                    alt="photoshop"></li>
+            <li><img width="200px" id="1"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIWU1i5bPg89OmJDUR3DBByfwYala0HNAc_mIqEUFnFg&s=10">
+            </li>
+            <li><img width="200px" id="2"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHg1_N17bBZ9qtMcBCttsAbBAY-Q3ov9Eje1mt-rxKnQ&s=10">
+            </li>
+
+            <li><img width="200px" id="3" src="https://img-c.udemycdn.com/course/480x270/5346430_f677.jpg"></li>
+            <li id="google"><a  href="https://google.com">google</a> </li>
+        </ul>
+    </div>
+</body>
+<script>
+
+ //type , timestamp ,  defaultpreventd
+    // target, toElement , srcElement, currentElement
+    // Interview perspective : clientX, clientY, screenX, screenY
+    //altKet , ctrlkey, shiftkey, keyCode 
+
+    //1. Syntax of addEventListener() : element.addEventListener("event", function);
+    //  document.getElementById('photoshop').onclick=function(){
+    //     alert('demo create')
+    //  }
+
+//     document.getElementById('images').addEventListener('click',function(e){
+//         console.log("clicked inside the UI");
+//     })
+ 
+//     document.getElementById('1').addEventListener('click',function(e){
+//         console.log("1 clicked");
+//         e.stopPropagation()
+//     })
+
+//    document.getElementById('1').addEventListener('dblclick',function(e){
+//     alert('hello')
+//    })
+   
+//    document.getElementById('google').addEventListener('click',function(e){
+//     console.log("google click")
+//     e.preventDefault()
+//     e.stopPropagation()
+//    })
+
+   // 1. When we use false (Event Bubbling) 	Child → Parent
+   // 2. When we use true (Event Capturing)     Parent → Child
+
+    // document.querySelector('#images').addEventListener('click',function(e){
+    //   let a = e.target.parentNode
+    //   a.remove()
+        
+    // })
+
+  
+</script>
+</html>
+
+//JAVASCRIPT run event sequentially

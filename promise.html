@@ -1,0 +1,101 @@
+// Promise is used to handle asynchronous operations without blocking the execution of other code.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ss
+</body>
+</html>
+<script>
+// let firstpromise = new Promise( (resolve,reject) => {
+    // console.log("hello world..")
+    // resolve(100)
+    // reject( new Error("Internal error"))
+// }); 
+
+// setTimeout( () => {
+//     console.log("hello world")
+// },3000)
+// console.log("akshar")
+
+// let demo= new Promise( (resolve,reject) => {
+//     setTimeout(function demo(){
+//         console.log("hello world")
+        
+//     },3000)
+     
+// })
+
+// let promise1 = new Promise( (resoleve,reject) => {
+//     let success = true
+//     if(success){
+//         resoleve(10)
+//     }
+//     else{
+//         reject("Internal server error")
+//     }
+// });
+
+// promise1.then( (msg) => {
+//     console.log("first" + msg)
+//     return 20;
+// }).then( (msg) => {
+//     console.log("second" + msg)
+//     return 30;
+// }).then( (msg)=>{
+//     console.log("third" + msg)
+// }).catch( (error) => {
+//     console.error(error)
+// }).finally( (msg) => {
+//     console.log("always execute this blck...")
+// })
+
+// promise1.then((message) => {
+//     console.log(message)
+// }).catch( (error) => {
+//     console.log(error)
+// })
+
+// let promise1 = new Promise( (resolve,reject) => {
+//     setTimeout(resolve,1000,"First")
+// })
+
+// let promise2 = new Promise( (resolve,reject) => {
+//     setTimeout(resolve,200,"Second")
+// })
+
+// let promise3 = new Promise( (resolve,reject) => {
+//     setTimeout(resolve,3000,"Third")
+// })
+// Promise.all([promise1,promise2,promise3])
+// .then( (value) => {
+//     console.log(value);
+// }).catch( (error) => {
+//     console.log("error" + error)
+// })
+// console.log("hello world")
+
+
+
+async function demo()
+{
+    let promise1  = await new Promise( (resolve,reject) => {
+        setTimeout( () => {
+            resolve("demo file")
+        },2000)
+    });
+    console.log(promise1)
+}
+async function demo1(){
+     console.log("hello")
+     await demo();
+    console.log("world")
+}
+demo1()
+</script>

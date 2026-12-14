@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<script>
+// console.log("hello")
+// function call(){
+//     setTimeout( () => {
+//         console.log("demo file")
+//     },2000)
+// }
+// call()
+// console.log("world")
+
+async function getdata() {
+    let a = await fetch('https://jsonplaceholder.typicode.com/posts/1')
+    let data = await Response.json(a)
+    console.log(data)
+
+}
+getdata()
+</script>
